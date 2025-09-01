@@ -1,0 +1,9 @@
+1. Tools Does not Guarantee Success
+2. Establish Version 1 deliverable 
+3. stop feature creep 
+4. communicate mid-level development 
+5. keep the small project
+6. Break your project into parts 
+7. Don't build google scale project 
+8. Learn to small things before big things 
+9. balance you optimism with reality 

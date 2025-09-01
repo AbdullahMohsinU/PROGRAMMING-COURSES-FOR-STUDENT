@@ -1,0 +1,2 @@
+SELECT DISTINCT( Dept_id) FROM department;
+SELECT * FROM employee WHERE Salary 21000 AND 3400000;
